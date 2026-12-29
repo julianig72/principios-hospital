@@ -1,6 +1,6 @@
 # Principios de atención
 
-Sitio estático en español basado en el material facilitado del plan estratégico de relación con los pacientes (2017–2018). El contenido se atribuye a Carlos Mascias, director del hospital. Es una síntesis de principios, no un documento de procedimientos clínicos ni una política vigente.
+Sitio estático en español basado en el material facilitado del plan estratégico de relación con los pacientes (2017–2018). El contenido se atribuye a Carlos Mascías, director del hospital, e incluye su acróstico DESPERTARSE, reproducido tal como lo facilitó. Es una síntesis de principios, no un documento de procedimientos clínicos ni una política vigente.
 
 ## Consulta local
 
